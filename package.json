@@ -1,0 +1,33 @@
+{
+  "name": "shyphenate",
+  "version": "1.0.0",
+  "description": "Shavian hyphenation library - inserts soft hyphens at syllable boundaries",
+  "main": "dist/shyphenate.js",
+  "bin": {
+    "shyphenate": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "make build",
+    "test": "make test",
+    "clean": "make clean"
+  },
+  "keywords": [
+    "shavian",
+    "hyphenation",
+    "syllabification",
+    "typography"
+  ],
+  "author": "Jonathan Ross <jonathan@joro.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cozmic72/shyphenator.git"
+  },
+  "homepage": "https://github.com/cozmic72/shyphenator",
+  "bugs": {
+    "url": "https://github.com/cozmic72/shyphenator/issues"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

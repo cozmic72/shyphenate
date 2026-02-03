@@ -1,0 +1,40 @@
+.TH SHYPHENATE 1 "2026-02-03" "shyphenate {{VERSION}}" "User Commands"
+.SH NAME
+shyphenate \- insert soft hyphens at syllable boundaries in Shavian text
+.SH SYNOPSIS
+.B shyphenate
+[\fB\-\-min\-length\fR \fIN\fR]
+[\fIFILE\fR...]
+.br
+.B shyphenate
+\fB\-\-help\fR | \fB\-h\fR
+.br
+.B shyphenate
+\fB\-\-version\fR | \fB\-v\fR
+.SH DESCRIPTION
+.B shyphenate
+inserts soft hyphens (U+00AD) at syllable boundaries in Shavian text using the Maximal Onset Principle.
+.PP
+This approach produces phonetically natural breaks that may seem unfamiliar to readers accustomed to conventional English orthography. For example, "button" hyphenates as 𐑚𐑳-𐑑𐑩𐑯 rather than but-ton, and "silent" as 𐑕𐑲-𐑤𐑩𐑯𐑑 rather than si-lent.
+.PP
+Reads from standard input if no files are provided.
+.SH OPTIONS
+.TP
+.BR \-\-min\-length " " \fIN\fR
+Minimum word length to hyphenate (default: 5).
+.TP
+.BR \-h ", " \-\-help
+Show help message.
+.TP
+.BR \-v ", " \-\-version
+Show version.
+.SH EXAMPLES
+.nf
+echo "𐑥𐑰𐑑𐑦𐑙" | shyphenate
+shyphenate document.txt
+shyphenate \-\-min\-length 6 file.txt
+.fi
+.SH AUTHOR
+Jonathan Ross <jonathan@joro.io>
+.SH SEE ALSO
+https://github.com/cozmic72/shyphenator
